@@ -1,16 +1,19 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "mps-to-circuit"
 version = "0.1.2"
 description = "Tool to convert a matrix product state to a Qiskit quantum circuit."
 readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE.txt"]
 requires-python = ">=3.10, <3.13"
 dependencies = [
     "qiskit>=1.0.0",
     "quimb>=1.10.0",
 ]
-
-[tool.setuptools]
-license-files = []
 
 [tool.uv]
 dev-dependencies = [
