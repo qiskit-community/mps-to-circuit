@@ -21,3 +21,6 @@ wheels/
 
 # coverage
 .coverage
+
+# macOS
+.DS_Store

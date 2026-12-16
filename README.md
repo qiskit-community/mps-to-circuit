@@ -51,8 +51,23 @@ Or using the "approximate" method
 [[Ran2019](https://arxiv.org/abs/1908.07958)]:
 
 ```python
-qc = mps_to_circuit(mps_arrays, method="approximate", shape="lpr", num_layers=3)
+qc = mps_to_circuit(
+    mps_arrays,
+    method="approximate",
+    shape="lpr",
+    num_layers=3,
+    gate_cutoff=1e-10,
+    gate_max_bond=64,
+    layer_cutoff=1e-8,
+    layer_max_bond=32,
+)
 ```
+
+Here `gate_cutoff` and `gate_max_bond` set the relative singular-value threshold and maximum bond
+dimension for the residual MPS after each inverse two-qubit gate.
+`layer_cutoff` and `layer_max_bond` set the same limits after each layer.
+These truncation options do not change the maximum bond dimension of two approximation used to 
+construct each circuit layer.
 
 ## Development
 
