@@ -11,7 +11,7 @@ license = "Apache-2.0"
 license-files = ["LICENSE.txt"]
 requires-python = ">=3.10, <3.13"
 dependencies = [
-    "qiskit>=1.0.0",
+    "qiskit>=1.0.0,<3",
     "quimb>=1.10.0",
 ]
 
